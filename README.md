@@ -18,6 +18,13 @@ Mojo · Rust · Java · Scala · Python · Kubernetes · Solana
 - **[MNIST Datasets](https://github.com/ratulb/mnist_datasets)** — MNIST dataset loader.
 - **[Pure CIFAR-10](https://github.com/ratulb/pure_cifar_10)** — CIFAR-10 dataset loader.
 
+### Mojo Systems & Data Stack
+- **[mxtree](https://github.com/ratulb/mxtree)** — Strict XML, typed JSON, and canonical XML for Mojo: bounded parsing, aliasing handles, byte-stable output.
+- **[mxlang](https://github.com/ratulb/mxlang)** — Resumable workflow interpreter in Mojo: XML programs with explicit effects, snapshots, and bounded execution.
+- **[mxpersist](https://github.com/ratulb/mxpersist)** — Persistence contracts for the mx stack: document schemas, instance validation, migration planning, catalog metadata, store traits, and faults.
+- **[mxdb-pg](https://github.com/ratulb/mxdb-pg)** — PostgreSQL driver for the mx stack: wire protocol, SCRAM authentication, typed rows, pooling, document/durable/lease stores, DDL generation, and schema boot.
+- **[mx-http](https://github.com/ratulb/mx-http)** — HTTP and Unix-domain-socket transport for the mx stack: client/server, composite routing, node table, and a cross-thread driver runtime.
+
 ### Kubernetes & Infrastructure
 - [k8s-easy-install](https://github.com/ratulb/k8s-easy-install) — One-script Kubernetes cluster setup via SSH menu (haproxy/nginx/envoy). No Ansible, no manual per-machine login.
 - [k8s-chaos-harness](https://github.com/ratulb/k8s-chaos-harness) — Benchmark for testing whether an LLM can diagnose and repair real etcd failures on live Kubernetes clusters.
@@ -34,6 +41,7 @@ Mojo · Rust · Java · Scala · Python · Kubernetes · Solana
 
 ## Writing
 - [Tokens to Transformers in Mojo](https://github.com/ratulb/tokens-to-transformers) — Build GPT-2 from scratch, tokenizer to training loop, in a systems language for AI. Six chapters complete.
+- [Tokens to Agents](https://ratulb.github.io/tokens-to-agents/) ([source](https://github.com/ratulb/tokens-to-agents)) — An evolving guide to modern AI systems, from tokens to agents.
 - [Tech Cottage](https://ratulb.github.io/techcottage/) — Mojo, Rust, Kubernetes, Solana, gRPC, and systems programming.
 - [Rust Programming](https://ratulb.github.io/rust_programming) — Programming problems in rust
 - [Arrows](https://crates.io/crates/arrows) — A distributed Rust actor framework
