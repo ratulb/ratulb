@@ -42,6 +42,7 @@ Mojo · Rust · Java · Scala · Python · Kubernetes · Solana
 ## Writing
 - [Tokens to Transformers in Mojo](https://github.com/ratulb/tokens-to-transformers) — Build GPT-2 from scratch, tokenizer to training loop, in a systems language for AI. Six chapters complete.
 - [Tokens to Agents](https://ratulb.github.io/tokens-to-agents/) ([source](https://github.com/ratulb/tokens-to-agents)) — An evolving guide to modern AI systems, from tokens to agents.
+- [Agents on a Leash](https://ratulb.github.io/agents-on-a-leash/) ([source](https://github.com/ratulb/agents-on-a-leash)) — A practical book on designing agentic systems: what to build, what to forbid, and how to prove it works.
 - [Tech Cottage](https://ratulb.github.io/techcottage/) — Mojo, Rust, Kubernetes, Solana, gRPC, and systems programming.
 - [Rust Programming](https://ratulb.github.io/rust_programming) — Programming problems in rust
 - [Arrows](https://crates.io/crates/arrows) — A distributed Rust actor framework
